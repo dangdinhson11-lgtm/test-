@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vCard - Danh mục cá nhân</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/my-avatar.png" alt="Quang Dũng" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Quang Dung">Quang Dũng</h1>
+
+          <p class="title">Nhà phát triển Web</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Thông tin liên hệ</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Hộp thư</p>
+
+              <a href="mailto:ldqdung@outlook.com" class="contact-link">ldqdung@outlook.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Số điện thoại</p>
+
+              <a href="tel:+84981717978" class="contact-link">+84 981 71 79 78</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Ngày sinh</p>
+
+              <time datetime="2005-09-03">Ngày 3 tháng 9, 2005</time>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Địa chỉ</p>
+
+              <address>Quận 3, TP.HCM, Việt Nam</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link  active" data-nav-link>Về tôi</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Tiểu sử</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Portfolio</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Blog</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Liên hệ</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="về tôi">
+
+        <header>
+          <h2 class="h2 article-title">Về tôi</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            Tôi là một Chuyên viên Phân tích Dữ liệu Kinh doanh (Business Analytics) và Nhà phát triển Backend đang sống ở Quận 3, TP.HCM. Điểm mạnh của tôi là thiết kế hệ thống, lập trình Backend và thiết kế UX/UI.
+            Tôi yêu thích việc biến những vấn đề phức tạp thành những thiết kế đẹp mắt và trực quan.
+          </p>
+
+          <p>
+            Công việc của tôi là xây dựng trang web của bạn sao cho vừa đầy đủ chức năng, dễ sử dụng, vừa có tính thẩm mỹ cao. 
+            Hơn thế nữa, tôi luôn thêm dấu ấn cá nhân vào sản phẩm của bạn và đảm bảo nó bắt mắt, dễ dùng. Mục tiêu của tôi là truyền tải 
+            thông điệp và bản sắc của bạn theo cách sáng tạo nhất. Tôi đã thực hiện thiết kế web cho nhiều thương hiệu nổi tiếng.
+          </p>
+        </section>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">Tôi đang làm gì</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg
+                " alt="design icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Thiết kế Web</h4>
+
+                <p class="service-item-text">
+                  Những thiết kế hiện đại và chất lượng cao nhất được thực hiện ở trình độ chuyên nghiệp.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Phát triển Web</h4>
+
+                <p class="service-item-text">
+                  Phát triển các trang web chất lượng cao ở trình độ chuyên nghiệp.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Ứng dụng di động</h4>
+
+                <p class="service-item-text">
+                  Phát triển chuyên nghiệp các ứng dụng cho hệ điều hành iOS và Android.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Nhiếp ảnh</h4>
+
+                <p class="service-item-text">
+                  Tôi thực hiện những bức ảnh chất lượng cao thuộc bất kỳ thể loại nào ở trình độ chuyên nghiệp.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <!--
+          - testimonials
+        -->
+
+        <section class="testimonials">
+
+          <h3 class="h3 testimonials-title">Đánh giá từ khách hàng</h3>
+
+          <ul class="testimonials-list has-scrollbar">
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-1.png" alt="Daniel Lewis" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Daniel Lewis</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Tôi được thuê để tạo dựng bộ nhận diện thương hiệu cho công ty. Chúng tôi rất hài lòng với kết quả đạt được. 
+                    Cô ấy có nhiều kinh nghiệm và luôn quan tâm đến nhu cầu của khách hàng.
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-2.png" alt="Jessica Miller" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Jessica Miller</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Tôi được thuê để tạo dựng bộ nhận diện thương hiệu cho công ty. Chúng tôi rất hài lòng với kết quả đạt được. 
+                    Cô ấy có nhiều kinh nghiệm và luôn quan tâm đến nhu cầu của khách hàng.
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-3.png" alt="Emily Evans" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Emily Evans</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Tôi được thuê để tạo dựng bộ nhận diện thương hiệu cho công ty. Chúng tôi rất hài lòng với kết quả đạt được. 
+                    Cô ấy có nhiều kinh nghiệm và luôn quan tâm đến nhu cầu của khách hàng.
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-4.png" alt="Henry William" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Henry William</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Tôi được thuê để tạo dựng bộ nhận diện thương hiệu cho công ty. Chúng tôi rất hài lòng với kết quả đạt được. 
+                    Cô ấy có nhiều kinh nghiệm và luôn quan tâm đến nhu cầu của khách hàng.
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <!--
+          - testimonials modal
+        -->
+
+        <div class="modal-container" data-modal-container>
+
+          <div class="overlay" data-overlay></div>
+
+          <section class="testimonials-modal">
+
+            <button class="modal-close-btn" data-modal-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+
+            <div class="modal-img-wrapper">
+              <figure class="modal-avatar-box">
+                <img src="./assets/images/avatar-1.png" alt="Daniel Lewis" width="80" data-modal-img>
+              </figure>
+
+              <img src="./assets/images/icon-quote.svg" alt="quote icon">
+            </div>
+
+            <div class="modal-content">
+
+              <h4 class="h3 modal-title" data-modal-title>Daniel Lewis</h4>
+
+              <time datetime="2021-06-14">14 tháng 6, 2021</time>
+
+              <div data-modal-text>
+                <p>
+                  Tôi được thuê để tạo dựng bộ nhận diện thương hiệu cho công ty. Chúng tôi rất hài lòng với kết quả đạt được. 
+                  Cô ấy có nhiều kinh nghiệm và luôn quan tâm đến nhu cầu của khách hàng.
+                </p>
+              </div>
+
+            </div>
+
+          </section>
+
+        </div>
+
+
+        <!--
+          - clients
+        -->
+
+        <section class="clients">
+
+          <h3 class="h3 clients-title">Khách hàng</h3>
+
+          <ul class="clients-list has-scrollbar">
+
+            <li class="clients-item">
+              <a href="#">
+                <img src="./assets/images/logo-1-color.png" alt="client logo">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="#">
+                <img src="./assets/images/logo-2-color.png" alt="client logo">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="#">
+                <img src="./assets/images/logo-3-color.png" alt="client logo">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="#">
+                <img src="./assets/images/logo-4-color.png" alt="client logo">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="#">
+                <img src="./assets/images/logo-5-color.png" alt="client logo">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="#">
+                <img src="./assets/images/logo-6-color.png" alt="client logo">
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="tiểu sử">
+
+        <header>
+          <h2 class="h2 article-title">Tiểu sử</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Học vấn</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Đại học Nghệ thuật</h4>
+
+              <span>2007 — 2008</span>
+
+              <p class="timeline-text">
+                Nghiên cứu sâu về các nguyên lý thiết kế và lịch sử nghệ thuật, phát triển tư duy sáng tạo độc lập.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Học viện Nghệ thuật New York</h4>
+
+              <span>2006 — 2007</span>
+
+              <p class="timeline-text">
+                Chuyên sâu về thiết kế đồ họa kỹ thuật số và các công cụ đa phương tiện hiện đại.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Trường Trung học Thiết kế</h4>
+
+              <span>2002 — 2004</span>
+
+              <p class="timeline-text">
+                Bắt đầu làm quen với các khái niệm thiết kế cơ bản và phát triển kỹ năng vẽ tay.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Kinh nghiệm</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Giám đốc Sáng tạo</h4>
+
+              <span>2015 — Hiện tại</span>
+
+              <p class="timeline-text">
+                Dẫn dắt đội ngũ thiết kế thực hiện các dự án quy mô lớn, xây dựng chiến lược hình ảnh cho thương hiệu.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Giám đốc Nghệ thuật</h4>
+
+              <span>2013 — 2015</span>
+
+              <p class="timeline-text">
+                Quản lý quy trình sản xuất hình ảnh, đảm bảo tính nhất quán của thiết kế trên mọi nền tảng.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Thiết kế Web</h4>
+
+              <span>2010 — 2013</span>
+
+              <p class="timeline-text">
+                Thiết kế giao diện người dùng cho các trang web thương mại điện tử và cổng thông tin doanh nghiệp.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">Kỹ năng của tôi</h3>
+
+          <ul class="skills-list content-card">
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Thiết kế Web</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Thiết kế đồ họa</h5>
+                <data value="70">70%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 70%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Xây dựng thương hiệu</h5>
+                <data value="90">90%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">WordPress</h5>
+                <data value="50">50%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 50%;"></div>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+          <h2 class="h2 article-title">Portfolio</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+
+            <li class="filter-item">
+              <button class="active" data-filter-btn>Tất cả</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Thiết kế Web</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Ứng dụng</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Phát triển Web</button>
+            </li>
+
+          </ul>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+
+              <div class="select-value" data-selecct-value>Chọn danh mục</div>
+
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+
+            </button>
+
+            <ul class="select-list">
+
+              <li class="select-item">
+                <button data-select-item>Tất cả</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Thiết kế Web</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Ứng dụng</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Phát triển Web</button>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <ul class="project-list">
+
+            <li class="project-item  active" data-filter-item data-category="phát triển web">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Tài chính</h3>
+
+                <p class="project-category">Phát triển Web</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="phát triển web">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Orizon</h3>
+
+                <p class="project-category">Phát triển Web</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="thiết kế web">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Fundo</h3>
+
+                <p class="project-category">Thiết kế Web</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="ứng dụng">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-4.png" alt="brawlhalla" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Brawlhalla</h3>
+
+                <p class="project-category">Ứng dụng</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="thiết kế web">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">DSM.</h3>
+
+                <p class="project-category">Thiết kế Web</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="thiết kế web">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">MetaSpark</h3>
+
+                <p class="project-category">Thiết kế Web</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="phát triển web">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-7.png" alt="summary" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Tóm tắt</h3>
+
+                <p class="project-category">Phát triển Web</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="ứng dụng">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Quản lý nhiệm vụ</h3>
+
+                <p class="project-category">Ứng dụng</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="phát triển web">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-9.png" alt="arrival" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Điểm đến</h3>
+
+                <p class="project-category">Phát triển Web</p>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #BLOG
+      -->
+
+      <article class="blog" data-page="blog">
+
+        <header>
+          <h2 class="h2 article-title">Blog</h2>
+        </header>
+
+        <section class="blog-posts">
+
+          <ul class="blog-posts-list">
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-1.jpg" alt="Các hội nghị thiết kế năm 2022" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Thiết kế</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 tháng 2, 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Các hội nghị thiết kế năm 2022</h3>
+
+                  <p class="blog-text">
+                    Điểm lại các sự kiện thiết kế nổi bật và những xu hướng mới nhất trong năm.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-2.jpg" alt="Phông chữ tốt nhất cho mọi nhà thiết kế" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Thiết kế</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 tháng 2, 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Phông chữ tốt nhất cho nhà thiết kế</h3>
+
+                  <p class="blog-text">
+                    Lựa chọn phông chữ phù hợp là chìa khóa để tạo nên một sản phẩm thiết kế ấn tượng.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-3.jpg" alt="Điểm tin thiết kế #80" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Thiết kế</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 tháng 2, 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Điểm tin thiết kế #80</h3>
+
+                  <p class="blog-text">
+                    Tổng hợp những tin tức và tài nguyên thiết kế hữu ích trong tuần qua.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-4.jpg" alt="Tương tác UI của tuần" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Thiết kế</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 tháng 2, 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Tương tác UI của tuần</h3>
+
+                  <p class="blog-text">
+                    Khám phá những ý tưởng tương tác người dùng độc đáo và sáng tạo.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-5.jpg" alt="Nghệ thuật bị lãng quên của khoảng cách" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Thiết kế</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 tháng 2, 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Nghệ thuật của khoảng cách</h3>
+
+                  <p class="blog-text">
+                    Khoảng trắng trong thiết kế không chỉ là hư vô, nó là một yếu tố định hình cấu trúc.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-6.jpg" alt="Điểm tin thiết kế #79" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Thiết kế</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 tháng 2, 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Điểm tin thiết kế #79</h3>
+
+                  <p class="blog-text">
+                    Cùng nhìn lại những chuyển động đáng chú ý trong giới thiết kế tuần trước.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="liên hệ">
+
+        <header>
+          <h2 class="h2 article-title">Liên hệ</h2>
+        </header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d199666.5651251294!2d-121.58334177520186!3d38.56165006739519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809ac672b28397f9%3A0x921f6aaa74197fdb!2sSacramento%2C%20CA%2C%20USA!5e0!3m2!1sen!2sbd!4v1647608789441!5m2!1sen!2sbd"
+              width="400" height="300" loading="lazy"></iframe>
+          </figure>
+        </section>
+
+        <section class="contact-form">
+
+          <h3 class="h3 form-title">Biểu mẫu liên hệ</h3>
+
+          <form action="#" class="form" data-form>
+
+            <div class="input-wrapper">
+              <input type="text" name="fullname" class="form-input" placeholder="Họ và tên" required data-form-input>
+
+              <input type="email" name="email" class="form-input" placeholder="Địa chỉ Email" required data-form-input>
+            </div>
+
+            <textarea name="message" class="form-input" placeholder="Tin nhắn của bạn" required data-form-input></textarea>
+
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Gửi tin nhắn</span>
+            </button>
+
+          </form>
+
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+
+
+
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
